@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payroll Calculator - Leones</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+      <form id="payrollForm">
+    <label>Enter Basic Salary (Le):</label>
+    <input type="number" id="basicSalary" placeholder="Enter salary e.g 1500" required>
+
+    <button type="submit">Calculate Payroll</button>
+</form>
+
+        <div class="results">
+    <p>Medical Allowance (20%): Le <span id="medical"></span></p>
+    <p>Transport Allowance (15%): Le <span id="transport"></span></p>
+    <p>Feeding Allowance (12%): Le <span id="feeding"></span></p>
+    <p>House Allowance (25%): Le <span id="house"></span></p>
+    <p>Gross Salary: Le <span id="gross"></span></p>
+
+    <hr>
+
+    <p>NRA Tax (30%): Le <span id="nra"></span></p>
+    <p>NASSIT (15%): Le <span id="nassit"></span></p>
+
+    <h3>Net Salary: Le <span id="net"></span></h3>
+</div>
+    </div>
+    <footer>Made by Peter Nchezor🤵🏾 </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
